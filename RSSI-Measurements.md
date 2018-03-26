@@ -1,6 +1,6 @@
 ## Setup
 
-We've measured on a terrace (6th floor) in Berlin Mitte at around 5pm. The weather was cloudy, 2°-5°C with a humidity of about 85%.
+We've measured on a terrace (6th floor) in Berlin Mitte at around 5pm. The weather was cloudy, 2°-5°C with a humidity of about 85%. The Beacon has been attached to a cardboard box about 1 meter above the floor, facing towards the devices. The devices have been placed on foam cubes at the same height, facing towards the beacon.
 
 ### Devices
 
