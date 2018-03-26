@@ -1,21 +1,38 @@
 ## Setup
 
-asdf
+We've measured on a terrace (6th floor) in Berlin Mitte at around 5pm. The weather was cloudy, 2°-5°C with a humidity of about 85%.
 
 ### Devices
 
-asdf
+We've used Android devices from 4 different manufacturers:
+
+* Google Pixel (Android P, DP 1)
+* Samsung Galaxy S8 (Android O, 8.0.0)
+* HTC U11 (Android O, 8.0.0)
+* BlackBerry KEYone (Android N, 7.1.1)
+
+All devices were unlocked, purchased in Germany, had WiFi disabled and only the BLE Indoor Positioning App ([f30e55e](https://github.com/neXenio/BLE-Indoor-Positioning/tree/f30e55e754e4c3fc1e84133d518a03a20467186b)) running.
 
 ### Beacon
 
-asdf
+We've advertised iBeacon frames using the [BlueBeacon Maxi](https://www.blueupbeacons.com/index.php?page=maxi)  from BlueUp at in interval of 100 ms with the radio Tx power set to +- 0 dBm.
+
+* Hardware revision: 2.0
+* Firmware revision: 5.12
+* Software revision: S110-v.8.0.0
+* Radio Version: 4.0 Bluetooth Smart (Bluetooth Low Energy)
+* Radio Frequency: 2.402 to 2.480 GHz
+* Radio Module: Nordic SoC nRF51822 (MCU and transceiver)
+* Antenna: Printed meandered planar F-antenna
 
 ## Results
+
+Placeholder
 
 ### Mean RSSI
 
 [[/images/rssi-measurements/chart_mean_rssi.png]]
 
-asdf
+Placeholder
 
 [[/images/rssi-measurements/chart_mean_rssi_trend.png]]
