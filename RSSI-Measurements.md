@@ -35,10 +35,15 @@ We calculated the [mean][calculate-mean-source] RSSI (using the [MeanFilter][mea
 
 [[/images/rssi-measurements/chart_mean_rssi.png]]
 
-We calculated the RSSI [variance][calculate-variance-source] with a sliding window of 10 seconds.
-
 [[/images/rssi-measurements/chart_mean_rssi_trend.png]]
 
+### RSSI Variance
+
+We calculated the RSSI [variance][calculate-variance-source] with a sliding window of 10 seconds.
+
+[[/images/rssi-measurements/chart_variance_rssi.png]]
+
+[[/images/rssi-measurements/chart_variance_rssi_trend.png]]
 
 [mean-filter-source]: https://github.com/neXenio/BLE-Indoor-Positioning/blob/f30e55e754e4c3fc1e84133d518a03a20467186b/BLE%20Indoor%20Positioning/src/main/java/com/nexenio/bleindoorpositioning/ble/beacon/signal/MeanFilter.java
 
