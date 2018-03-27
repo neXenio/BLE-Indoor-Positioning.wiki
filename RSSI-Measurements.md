@@ -31,11 +31,11 @@ We measured with all devices listed above at each distance for at least 60 secon
 
 ### Mean RSSI
 
-We calculated the [mean][calculate-mean-source] RSSI (using the [MeanFilter][mean-filter-source]) over a sliding window of 3 seconds.
+We calculated the [mean][calculate-mean-source] RSSI (using the [MeanFilter][mean-filter-source]) with a sliding window of 3 seconds.
 
 [[/images/rssi-measurements/chart_mean_rssi.png]]
 
-Placeholder
+We calculated the RSSI [variance][calculate-variance-source] with a sliding window of 10 seconds.
 
 [[/images/rssi-measurements/chart_mean_rssi_trend.png]]
 
