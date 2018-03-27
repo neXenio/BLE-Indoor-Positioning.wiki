@@ -27,12 +27,21 @@ We've advertised iBeacon frames using the [BlueBeacon Maxi](https://www.blueupbe
 
 ## Results
 
-Placeholder
+We measured with all devices listed above at each distance for at least 60 seconds to make sure that no temporary spikes are affecting the results.
 
 ### Mean RSSI
+
+We calculated the [mean][calculate-mean-source] RSSI (using the [MeanFilter][mean-filter-source]) over a sliding window of 3 seconds.
 
 [[/images/rssi-measurements/chart_mean_rssi.png]]
 
 Placeholder
 
 [[/images/rssi-measurements/chart_mean_rssi_trend.png]]
+
+
+[mean-filter-source]: https://github.com/neXenio/BLE-Indoor-Positioning/blob/f30e55e754e4c3fc1e84133d518a03a20467186b/BLE%20Indoor%20Positioning/src/main/java/com/nexenio/bleindoorpositioning/ble/beacon/signal/MeanFilter.java
+
+[calculate-mean-source]: https://github.com/neXenio/BLE-Indoor-Positioning/blob/f30e55e754e4c3fc1e84133d518a03a20467186b/BLE%20Indoor%20Positioning/src/main/java/com/nexenio/bleindoorpositioning/ble/advertising/AdvertisingPacketUtil.java#L33
+
+[calculate-variance-source]: https://github.com/neXenio/BLE-Indoor-Positioning/blob/f30e55e754e4c3fc1e84133d518a03a20467186b/BLE%20Indoor%20Positioning/src/main/java/com/nexenio/bleindoorpositioning/ble/advertising/AdvertisingPacketUtil.java#L41
