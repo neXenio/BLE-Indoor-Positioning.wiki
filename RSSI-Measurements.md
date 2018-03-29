@@ -60,7 +60,9 @@ Furthermore, we can observe significant differences between the four tested devi
 
 ## Literature
 [1] R. Faragher und R. Harle, „An analysis of the accuracy of bluetooth low energy for indoor positioning applications“, in Proceedings of the 27th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+’14), 2014, S. 201–210.
+
 [2] K. Srinivasan und P. Levis, „RSSI is Under Appreciated“, 2006, S. 5.
+
 [3] K. Benkic, M. Malajner, P. Planinsic, und Z. Cucej, „Using RSSI value for distance estimation in wireless sensor networks based on ZigBee“, 2008, S. 303–306.
 
 
