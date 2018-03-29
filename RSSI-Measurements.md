@@ -39,8 +39,7 @@ We measured with all devices listed above at each distance for at least 60 secon
 
 Figure 1 and 2 show the calculated [mean][calculate-mean-source] RSSI (using the [MeanFilter][mean-filter-source]) with a sliding window of 3 seconds.
 
-[[/images/rssi-measurements/chart_mean_rssi_deviation.png]]
-Figure 1
+[[/images/rssi-measurements/chart_mean_rssi_deviation.png]] Figure 1
 
 [[/images/rssi-measurements/chart_mean_rssi_trend_deviation.png]]
 Figure 2
