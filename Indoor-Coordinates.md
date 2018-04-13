@@ -13,4 +13,4 @@ More beacons can be measured and calculated based on the already determined beac
 In this example the outdoor location measurement is averaged over 10 minutes using a HTC U11 and a laser to measure distances.
 
 `Location measurement = new Location(52.512292, 13.3909021);` <br />
-`Location beacon = measurement.getShiftedLocation(13.425, 353.84);`
+`Location beacon = measurement.getShiftedLocation(13.435, 353.84);`
