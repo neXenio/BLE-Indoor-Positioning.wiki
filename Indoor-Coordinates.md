@@ -1,5 +1,3 @@
-Indoor coordinates (latitude, longitude) for beacons
-
 To obtain the latitude and longitude of the beacons we need a reference position measured with the highest possible accuracy. For this purpose we averaged outdoor GPS measurements over 10 minutes on our terrace using a HTC U11 with the App [GPSLogger](https://play.google.com/store/apps/details?id=com.mendhak.gpslogger).
 
 Next we need to calculate the bearing of the building using multiple coordinates from Google Maps along the building edge. For each pair of locations we can calculate the angle using the `getAngleTo` method from [Location class](https://github.com/neXenio/BLE-Indoor-Positioning/blob/bb48bd83cc42b1bc9816e26eaaaf33f94cc6874a/BLE%20Indoor%20Positioning/src/main/java/com/nexenio/bleindoorpositioning/location/Location.java).
