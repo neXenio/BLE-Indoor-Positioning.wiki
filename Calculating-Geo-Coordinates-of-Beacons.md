@@ -2,7 +2,7 @@ For the multilateration, each beacon needs to have a known location (latitude an
 
 ## 1. Measure an outdoor reference location
 
-Find a nearby outdoor location that you can measure using GPS. Make sure that you measure for a few minutes to get a high accuracy. If you don't have a dedicated device for that, you can use a phone and an app like [GPSLogger](https://github.com/mendhak/gpslogger/)
+Find a nearby outdoor location that you can measure using GPS. Make sure that you measure for a few minutes to get a high accuracy. If you don't have a dedicated device for that, you can use a phone and an app like [GPSLogger](https://github.com/mendhak/gpslogger/).
 
 ## 2. Calculate an indoor reference location
 
