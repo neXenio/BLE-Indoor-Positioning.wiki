@@ -16,7 +16,7 @@ Find a location inside your building that has a line of sight to your outdoor re
 
 ## 3. Calculate beacon locations
 
-Based on your indoor reference location, measure or calculate the distances and angles to your beacons calculate their geo-coordinates as described in step 2. Measuring square angles will allow you to use the [Pythagorean theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and saves a lot of time.
+Based on your indoor reference location, measure or calculate the distances and angles to your beacons. Then calculate their geo-coordinates as described in step 2. Measuring square angles will allow you to use the [Pythagorean theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and saves a lot of time.
 
 # Example
 
