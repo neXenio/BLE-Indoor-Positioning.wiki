@@ -1,0 +1,1 @@
+Placeholder. See [Issue #89](https://github.com/neXenio/BLE-Indoor-Positioning/issues/89).
