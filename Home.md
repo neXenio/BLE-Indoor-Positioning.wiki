@@ -1,1 +1,1 @@
-Welcome to the BLE-Indoor-Positioning wiki!
+[[/images/demo-app/demo_app.gif]]
