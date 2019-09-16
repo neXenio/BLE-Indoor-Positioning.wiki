@@ -1,0 +1,44 @@
+{
+  "beaconInfo": {
+    "advertisingFrequency": 1,
+    "manufacturer": "Blue Up",
+    "model": "Maxi",
+    "name": "Blue Up 019135",
+    "transmissionPower": 0
+  },
+  "deviceInfo": {
+    "id": "57b4c99d1f22a7fc",
+    "manufacturer": "Google",
+    "model": "Pixel",
+    "osVersion": "Android 9 (SDK 28)"
+  },
+  "distance": 0.5,
+  "endTimestamp": 1568200605185,
+  "notes": "",
+  "rssis": [
+    -36,
+    -38,
+    -37,
+    -37,
+    -38,
+    -37,
+    -36,
+    -37,
+    -37,
+    -38,
+    -38,
+    -38,
+    -38,
+    -36,
+    -37,
+    -36,
+    -38,
+    -38,
+    -37,
+    -37,
+    -37,
+    -39,
+    -37
+  ],
+  "startTimestamp": 1568200541832
+}

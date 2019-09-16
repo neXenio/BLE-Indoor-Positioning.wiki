@@ -1,0 +1,45 @@
+{
+  "beaconInfo": {
+    "advertisingFrequency": 1,
+    "manufacturer": "Blue Up",
+    "model": "Maxi",
+    "name": "Blue Up 019135",
+    "transmissionPower": 0
+  },
+  "deviceInfo": {
+    "id": "6a9c5fd84223d6d9",
+    "manufacturer": "samsung",
+    "model": "SM-G950F",
+    "osVersion": "Android 9 (SDK 28)"
+  },
+  "distance": 10.0,
+  "endTimestamp": 1568201289347,
+  "notes": "",
+  "rssis": [
+    -60,
+    -64,
+    -63,
+    -60,
+    -72,
+    -69,
+    -68,
+    -62,
+    -63,
+    -60,
+    -67,
+    -69,
+    -71,
+    -63,
+    -58,
+    -67,
+    -61,
+    -58,
+    -69,
+    -68,
+    -60,
+    -59,
+    -59,
+    -58
+  ],
+  "startTimestamp": 1568201229689
+}

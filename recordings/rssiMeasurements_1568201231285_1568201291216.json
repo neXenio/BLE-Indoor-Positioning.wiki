@@ -1,0 +1,51 @@
+{
+  "beaconInfo": {
+    "advertisingFrequency": 1,
+    "manufacturer": "Blue Up",
+    "model": "Maxi",
+    "name": "Blue Up 019135",
+    "transmissionPower": 0
+  },
+  "deviceInfo": {
+    "id": "e0e53b9906b262f5",
+    "manufacturer": "HTC",
+    "model": "HTC U11",
+    "osVersion": "Android 8.0.0 (SDK 26)"
+  },
+  "distance": 10.0,
+  "endTimestamp": 1568201291216,
+  "notes": "",
+  "rssis": [
+    -59,
+    -60,
+    -66,
+    -64,
+    -63,
+    -71,
+    -68,
+    -69,
+    -60,
+    -60,
+    -63,
+    -64,
+    -60,
+    -66,
+    -69,
+    -71,
+    -68,
+    -72,
+    -65,
+    -60,
+    -62,
+    -60,
+    -60,
+    -62,
+    -60,
+    -59,
+    -59,
+    -62,
+    -62,
+    -63
+  ],
+  "startTimestamp": 1568201231285
+}

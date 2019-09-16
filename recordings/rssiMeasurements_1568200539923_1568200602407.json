@@ -1,0 +1,29 @@
+{
+  "beaconInfo": {
+    "advertisingFrequency": 1,
+    "manufacturer": "Blue Up",
+    "model": "Maxi",
+    "name": "Blue Up 019135",
+    "transmissionPower": 0
+  },
+  "deviceInfo": {
+    "id": "6dc742ac301cf6d6",
+    "manufacturer": "BlackBerry",
+    "model": "BBB100-2",
+    "osVersion": "Android 8.1.0 (SDK 27)"
+  },
+  "distance": 0.5,
+  "endTimestamp": 1568200602407,
+  "notes": "",
+  "rssis": [
+    -44,
+    -43,
+    -45,
+    -43,
+    -44,
+    -44,
+    -45,
+    -44
+  ],
+  "startTimestamp": 1568200539923
+}
