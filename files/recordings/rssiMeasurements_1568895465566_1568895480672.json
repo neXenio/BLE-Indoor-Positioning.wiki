@@ -1,0 +1,46 @@
+{
+  "beaconInfo": {
+    "advertisingFrequency": 10,
+    "manufacturer": "Blue Up",
+    "model": "Board",
+    "name": "Blue Up 006517",
+    "transmissionPower": 0
+  },
+  "deviceInfo": {
+    "id": "449d5d2f1f2b38e6",
+    "manufacturer": "Xiaomi",
+    "model": "Redmi 5 Plus",
+    "osVersion": "Android 8.1.0 (SDK 27)"
+  },
+  "distance": 10.0,
+  "endTimestamp": 1568895480672,
+  "notes": "",
+  "rssis": [
+    -84,
+    -62,
+    -66,
+    -67,
+    -74,
+    -64,
+    -66,
+    -64,
+    -66,
+    -82,
+    -67,
+    -67,
+    -68,
+    -64,
+    -92,
+    -75,
+    -63,
+    -80,
+    -69,
+    -64,
+    -76,
+    -70,
+    -74,
+    -65,
+    -70
+  ],
+  "startTimestamp": 1568895465566
+}
