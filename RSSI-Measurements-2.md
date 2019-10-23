@@ -38,7 +38,7 @@ In contrast to the last session, this one was performed indoor to create a more 
 |   Huawei Honor 6X   |  Android 7.0 (SDK 24)  |
 |      Huawei P20     |   Android 9 (SDK 28)   |
 |     LGE Nexus 5X    | Android 8.1.0 (SDK 27) |
-| Motorola Moto G (5) | Android 8.1.0 (SDK 27) |
+|   Motorola Moto G5  | Android 8.1.0 (SDK 27) |
 |  Samsung Galaxy A3  |  Android 7.0 (SDK 24)  |
 |  Samsung Galaxy A6  |   Android 9 (SDK 28)   |
 |  Samsung Galaxy S7  | Android 8.0.0 (SDK 26) |
