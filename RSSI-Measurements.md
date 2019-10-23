@@ -44,15 +44,28 @@ Plotted below is the mean RSSI measured on multiple phones for each beacon model
 
 The measured RSSIs from the Board almost match with the expected logarithmic function for signal loss, while the Maxi and Mini don't. That might be related to the more sophisticated antenna that we attached to the Board. Notice the drop at 2 meters as well as the spike at 5 meters.
 
+### RSSIs by phone
+
+Plotted below is the RSSI of each advertising package received on different phones, advertised by the Board beacon.
+
+[[/images/rssi-measurements/chart_measurement2_rssis_all.png]]
+
+The Galaxy S8 is the only model that produced two groups for each measured distance, resulting in a very high deviation. That makes it almost impossible to estimate distances based on the RSSI alone for this device.
+
 ### Mean RSSI by phone
 
-For this and the next charts, we only advertised using the Board beacon.
-
-Plotted below is the mean RSSI for different phones (solid line), as well as the standard deviation (semi-transparent area).
+Plotted below is the mean RSSI for different phones (solid line), as well as the standard deviation (semi-transparent area). It's similar to the chart above, just merging the individual RSSIs into a mean value.
 
 [[/images/rssi-measurements/chart_measurement2_rssis_mean.png]]
 
 Again, we see a drop at 2 meters as well as the spike at 5 meters. We can also observe that the Galaxy S8 had received the by far weakest signals with the highest deviation. If we'd measure an RSSI of -85 and had to estimate a distance, it could be anywhere between 0.5 and 10 meters for this device.
+
+### Mean RSSI of all phones
+
+Plotted below is the mean RSSI of all phones (solid line), as well as the standard deviation (semi-transparent area).
+
+[[/images/rssi-measurements/chart_measurement2_rssis_mean_all.png]]
+
 
 ## Literature
 [1] R. Faragher und R. Harle, „An analysis of the accuracy of bluetooth low energy for indoor positioning applications“, in Proceedings of the 27th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+’14), 2014, S. 201–210.
