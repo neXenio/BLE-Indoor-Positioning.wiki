@@ -37,6 +37,6 @@
 * Nexus 5
 
 [[/images/rssi-measurements/chart_all_rssis.png]]
-[[/images/rssi-measurements/chart_mean_rssis.png]]
-[[/images/rssi-measurements/chart_mean_rssis_all.png]]
+[[/images/rssi-measurements/chart_rssis_mean.png]]
+[[/images/rssi-measurements/chart_rssis_mean_all.png]]
 [[/images/rssi-measurements/chart_frequency.png]]
