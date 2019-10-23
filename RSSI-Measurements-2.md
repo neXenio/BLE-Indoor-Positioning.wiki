@@ -40,7 +40,8 @@
 |   SM-G950F   |   Samsung    |   {'Android 9 (SDK 28)'}   |
 |   TA-1012    |  Hmd Global  |   {'Android 9 (SDK 28)'}   |
 
-[[/images/rssi-measurements/chart_all_rssis.png]]
-[[/images/rssi-measurements/chart_rssis_mean.png]]
-[[/images/rssi-measurements/chart_rssis_mean_all.png]]
-[[/images/rssi-measurements/chart_frequency.png]]
+[[/images/rssi-measurements/chart_measurement2_rssis_all.png]]
+[[/images/rssi-measurements/chart_measurement2_rssis_mean.png]]
+[[/images/rssi-measurements/chart_measurement2_rssis_mean_all.png]]
+[[/images/rssi-measurements/chart_measurement2_rssis_mean_different_beacons.png]]
+[[/images/rssi-measurements/chart_measurement2_frequency.png]]
