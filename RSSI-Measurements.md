@@ -4,58 +4,45 @@ Indoor Positioning is a wide area of research with many unsolved problems and di
 
 ## Setup
 
-We've measured on a terrace (6th floor) in Berlin Mitte at around 5pm. The weather was cloudy, 2°-5°C with a humidity of about 85%. The Beacon has been attached to a cardboard box about 1 meter above the floor, facing towards the devices _(circle 1)_. The devices have been placed on foam cubes at the same height, facing towards the beacon _(circle 2)_.
+We've measured different combinations of beacons, phones and distances in our office. The beacons have been attached to a flat metal surface, about 0.5 meters above the floor, facing towards the phones (_circles 1-3_). The phones have been placed on foam cubes, with the screen up, facing towards the beacons (_circle 4_).
 
-[[/images/rssi-measurements/photo_setup_01_small.jpg]]
+[[/images/rssi-measurements/photo_setup_02_small.jpg]]
 
-### Beacon
+### Beacons
 
-We've advertised iBeacon frames using the [BlueBeacon Maxi](https://www.blueupbeacons.com/index.php?page=maxi)  from BlueUp at in interval of 100 ms with the radio Tx power set to +- 0 dBm.
+We've advertised iBeacon frames using different beacon models from [BlueUp](https://www.blueupbeacons.com/) at an interval of 100 ms with the radio Tx power set to +- 0 dBm. Models used were the [Maxi](https://www.blueupbeacons.com/index.php?page=maxi) (_circle 1_), the [Board](https://www.blueupbeacons.com/index.php?page=board) (_circle 2_) and the [Mini](https://www.blueupbeacons.com/index.php?page=mini) (_circle 3_). The key difference between these models is the power source. The Maxi and Mini use a printed meandered planar F-antenna while the board has an external antenna attached.
 
-* Hardware revision: 2.0
-* Firmware revision: 5.12
-* Software revision: S110-v.8.0.0
-* Radio Version: 4.0 Bluetooth Smart (Bluetooth Low Energy)
-* Radio Frequency: 2.402 to 2.480 GHz
-* Radio Module: Nordic SoC nRF51822 (MCU and transceiver)
-* Antenna: Printed meandered planar F-antenna
+| Property        | Value                      |
+|-----------------|----------------------------|
+| Radio Version   | 4.0 Bluetooth Smart (BLE)  |
+| Radio Frequency | 2.402 to 2.480 GHz         |
+| Radio Module    | Nordic SoC nRF51822        |
 
-### Devices
+### Phones
 
-We've used Android devices from 4 different manufacturers:
+We've scanned using Android devices from different manufacturers:
 
-* Google Pixel (Android P, DP 1)
-* Samsung Galaxy S8 (Android O, 8.0.0)
-* HTC U11 (Android O, 8.0.0)
-* BlackBerry KEYone (Android N, 7.1.1)
+* BlackBerry
+* Google
+* HTC
+* Nokia
+* Huawei
+* LG
+* Motorola
+* Samsung
+* Xiaomi
 
-All devices were unlocked, purchased in Germany, had WiFi disabled and only the BLE Indoor Positioning App ([f30e55e](https://github.com/neXenio/BLE-Indoor-Positioning/tree/f30e55e754e4c3fc1e84133d518a03a20467186b)) running.
+All devices were unlocked, purchased in Germany, had WiFi disabled and only the BLE Indoor Positioning App ([f30e55e](https://github.com/neXenio/BLE-Indoor-Positioning/tree/f30e55e754e4c3fc1e84133d518a03a20467186b)) running. Each measurement had a duration of 60 seconds to make sure that no temporary spikes are affecting the results.
 
-## Results
+## Measurements
 
-We measured with all devices listed above at each distance for at least 60 seconds to make sure that no temporary spikes are affecting the results.
+### Mean RSSI by beacon model
 
-### Mean RSSI
+Plotted below is the mean RSSI measured on multiple phones for each beacon model (solid line), as well as the standard deviation (semi-transparent area). All beacons had the same configuration. The used phones were the BlackBerry KEYone, Google Pixel 1, Google Pixel 2, HTC U11 and the Samsung Galaxy S8. 
 
-Figure 1 and 2 show the calculated [mean][calculate-mean-source] RSSI (using the [MeanFilter][mean-filter-source]) with a sliding window of 3 seconds.
+[[/images/rssi-measurements/chart_measurement2_rssis_mean_different_beacons.png]]
 
-[[/images/rssi-measurements/chart_mean_rssi_deviation.png]] Figure 1
-
-[[/images/rssi-measurements/chart_mean_rssi_trend_deviation.png]]
-Figure 2
-
-### RSSI Standard Deviation
-
-We calculated the RSSI [variance][calculate-variance-source] with a sliding window of 10 seconds and extracted the standard deviation from it. Figure 3 and 4 focus on the standard deviation in relation to the distance. To use the RSSI later for our distance calculation we utilize the log distance [path loss model](https://en.wikipedia.org/wiki/Log-distance_path_loss_model). Since this function is logarithmic, a difference of 1 dBm represents a smaller distance for higher RSSI values. Therefore, the same standard deviation at a higher distance is worse, because of the resulting distance due to the log loss distance calculation.
-
-[[/images/rssi-measurements/chart_deviation_rssi.png]]
-Figure 3
-
-[[/images/rssi-measurements/chart_deviation_rssi_trend.png]]
-Figure 4
-
-We can observe that in our experiment there is no clear relationship between the standard deviation of the RSSI values and the distance to the beacon. We assume this is due to [multipath propagation](https://en.wikipedia.org/wiki/Multipath_propagation). When averaging all devices in Figure 4, we can see that the standard deviation drastically increases after 3m and is relatively constant at 10 meters and further away.
-Furthermore, we can observe significant differences between the four tested devices. The Google Pixel and the Blackberry KEYone produced significant less deviation, than the HTC U11 and the Samsung Galaxy S8.
+The measured RSSIs from the Board almost match with the expected logarithmic function for signal loss, while the Maxi and Mini don't. That might be related to the more sophisticated antenna that we attached to the Board. Notice the drop at 2 meters as well as the spike at 5 meters, which is also present in the upcoming charts.
 
 ## Literature
 [1] R. Faragher und R. Harle, „An analysis of the accuracy of bluetooth low energy for indoor positioning applications“, in Proceedings of the 27th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+’14), 2014, S. 201–210.
