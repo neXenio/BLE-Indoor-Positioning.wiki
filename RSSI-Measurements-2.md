@@ -36,8 +36,8 @@
 | Motorola Moto G (5) | Android 8.1.0 (SDK 27) |
 |  Samsung Galaxy A3  |  Android 7.0 (SDK 24)  |
 |  Samsung Galaxy A6  |   Android 9 (SDK 28)   |
+|  Samsung Galaxy S7  | Android 8.0.0 (SDK 26) |
 |  Samsung Galaxy S8  |   Android 9 (SDK 28)   |
-|   Samsung SM-G935F  | Android 8.0.0 (SDK 26) |
 | Xiaomi Redmi 5 Plus | Android 8.1.0 (SDK 27) |
 
 [[/images/rssi-measurements/chart_measurement2_rssis_all.png]]
