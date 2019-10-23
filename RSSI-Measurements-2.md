@@ -22,21 +22,23 @@
 
 ## Devices
 
-* HTC U11
-* Xiaomi Redmi 5 Plus
-* Pixel
-* Pixel 2
-* Pixel 3 XL
-* BlackBerry KEYone
-* Huawei Honor 6X
-* Huawei P20
-* Samsung Galaxy A3
-* Samsung Galaxy A6
-* Samsung Galaxy S7
-* Samsung Galaxy S8
-* Moto G5
-* Nokia 8
-* Nexus 5
+|    model     | Manufacturer |        Os Versions         |
+| :----------- | :----------: | :------------------------: |
+|   BBB100-2   |  Blackberry  | {'Android 8.1.0 (SDK 27)'} |
+|   BLN-L21    |    HUAWEI    |  {'Android 7.0 (SDK 24)'}  |
+|   EML-L29    |    HUAWEI    |   {'Android 9 (SDK 28)'}   |
+|   HTC U11    |     HTC      | {'Android 8.0.0 (SDK 26)'} |
+|  Moto G (5)  |   Motorola   | {'Android 8.1.0 (SDK 27)'} |
+|   Nexus 5X   |     LGE      | {'Android 8.1.0 (SDK 27)'} |
+|    Pixel     |    Google    |   {'Android 9 (SDK 28)'}   |
+|   Pixel 2    |    Google    |  {'Android 10 (SDK 29)'}   |
+|  Pixel 3 XL  |    Google    |  {'Android 10 (SDK 29)'}   |
+| Redmi 5 Plus |    Xiaomi    | {'Android 8.1.0 (SDK 27)'} |
+|   SM-A310F   |   Samsung    |  {'Android 7.0 (SDK 24)'}  |
+|  SM-A600FN   |   Samsung    |   {'Android 9 (SDK 28)'}   |
+|   SM-G935F   |   Samsung    | {'Android 8.0.0 (SDK 26)'} |
+|   SM-G950F   |   Samsung    |   {'Android 9 (SDK 28)'}   |
+|   TA-1012    |  Hmd Global  |   {'Android 9 (SDK 28)'}   |
 
 [[/images/rssi-measurements/chart_all_rssis.png]]
 [[/images/rssi-measurements/chart_rssis_mean.png]]
