@@ -45,8 +45,17 @@ In contrast to the last session, this one was performed indoor to create a more 
 |  Samsung Galaxy S8  |   Android 9 (SDK 28)   |
 | Xiaomi Redmi 5 Plus | Android 8.1.0 (SDK 27) |
 
+### All RSSIs for different devices for beacon model Board
 [[/images/rssi-measurements/chart_measurement2_rssis_all.png]]
+
+### Mean RSSIs with standard deviation for beacon Board
 [[/images/rssi-measurements/chart_measurement2_rssis_mean.png]]
+
+### Mean RSSIs over all devices with standard deviation for beacon Board
 [[/images/rssi-measurements/chart_measurement2_rssis_mean_all.png]]
+
+### Mean RSSIs over different beacons
 [[/images/rssi-measurements/chart_measurement2_rssis_mean_different_beacons.png]]
+
+### Frequencies for different devices for beacon model Board
 [[/images/rssi-measurements/chart_measurement2_frequency.png]]
