@@ -3,6 +3,8 @@ The measurement was performed similarly to the first session and with the same g
 ## Setup
 In contrast to the last session, this one was performed indoor to create a more realistic setting. The beacons were glued to a wall and recording separately. The devices were placed on the same height with their display showing upwards and pointing towards the beacons. The recordings were performed in batches, therefore we used up to 5 devices at a time placed next to each other.
 
+[[/images/rssi-measurements/photo_setup_2_small.jpg]]
+
 ## Beacons
 
 # [Maxi](https://www.blueupbeacons.com/index.php?page=maxi)
