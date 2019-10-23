@@ -32,7 +32,7 @@ We've scanned using Android devices from different manufacturers:
 * Samsung
 * Xiaomi
 
-All devices were unlocked, purchased in Germany, had WiFi disabled and only the BLE Indoor Positioning App ([f30e55e](https://github.com/neXenio/BLE-Indoor-Positioning/tree/f30e55e754e4c3fc1e84133d518a03a20467186b)) running. Each measurement had a duration of 60 seconds to make sure that no temporary spikes are affecting the results.
+All devices were unlocked, purchased in Germany, had WiFi disabled and only the BLE Indoor Positioning App ([7c5bb1588e](https://github.com/neXenio/BLE-Indoor-Positioning/tree/7c5bb1588e788b523eae0bcc68134f66d6734834)) running. Each measurement had a duration of 60 seconds to make sure that no temporary spikes were affecting the results.
 
 ## Measurements
 
@@ -42,7 +42,17 @@ Plotted below is the mean RSSI measured on multiple phones for each beacon model
 
 [[/images/rssi-measurements/chart_measurement2_rssis_mean_different_beacons.png]]
 
-The measured RSSIs from the Board almost match with the expected logarithmic function for signal loss, while the Maxi and Mini don't. That might be related to the more sophisticated antenna that we attached to the Board. Notice the drop at 2 meters as well as the spike at 5 meters, which is also present in the upcoming charts.
+The measured RSSIs from the Board almost match with the expected logarithmic function for signal loss, while the Maxi and Mini don't. That might be related to the more sophisticated antenna that we attached to the Board. Notice the drop at 2 meters as well as the spike at 5 meters.
+
+### Mean RSSI by phone
+
+For this and the next charts, we only advertised using the Board beacon.
+
+Plotted below is the mean RSSI for different phones (solid line), as well as the standard deviation (semi-transparent area).
+
+[[/images/rssi-measurements/chart_measurement2_rssis_mean.png]]
+
+Again, we see a drop at 2 meters as well as the spike at 5 meters. We can also observe that the Galaxy S8 had received the by far weakest signals with the highest deviation. If we'd measure an RSSI of -85 and had to estimate a distance, it could be anywhere between 0.5 and 10 meters for this device.
 
 ## Literature
 [1] R. Faragher und R. Harle, „An analysis of the accuracy of bluetooth low energy for indoor positioning applications“, in Proceedings of the 27th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+’14), 2014, S. 201–210.
