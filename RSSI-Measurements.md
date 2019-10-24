@@ -66,6 +66,13 @@ Plotted below is the mean RSSI of all phones (solid line), as well as the standa
 
 [[/images/rssi-measurements/chart_measurement2_rssis_mean_all.png]]
 
+### Frequency of advertising frames by phone
+
+Plotted below the the amount of received advertising frames per second for different phones.
+
+[[/images/rssi-measurements/chart_measurement2_frequency.png]]
+
+A higher frequency allows us to better filter the RSSI values, resulting in a more stable distance estimation.
 
 ## Literature
 [1] R. Faragher und R. Harle, „An analysis of the accuracy of bluetooth low energy for indoor positioning applications“, in Proceedings of the 27th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+’14), 2014, S. 201–210.
